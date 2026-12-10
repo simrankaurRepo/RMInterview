@@ -1,0 +1,22 @@
+# Dependencies
+node_modules/
+
+# Cypress output
+cypress/screenshots/
+cypress/videos/
+
+# Reports
+cypress/reports
+
+# Downloads
+cypress/downloads/
+
+# Environment
+.env
+
+# System files
+.DS_Store
+Thumbs.db
+
+.vscode/* 
+.env

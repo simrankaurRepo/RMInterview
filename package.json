@@ -1,0 +1,24 @@
+{
+  "name": "rminterview",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/simrankaurRepo/RMInterview.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/simrankaurRepo/RMInterview/issues"
+  },
+  "homepage": "https://github.com/simrankaurRepo/RMInterview#readme",
+  "devDependencies": {
+    "cypress": "^16.5.1"
+  }
+}
